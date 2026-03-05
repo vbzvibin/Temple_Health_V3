@@ -1,0 +1,29 @@
+CMS FY2025 IPPS Final Rule Summary
+
+1. DRG Changes:
+- DRG 656 weight reduced by 8%
+- DRG 712 weight decreased by 5%
+- DRG 492 reclassified (-12% impact)
+- DRG 516 weight increased by 3%
+- DRG 820 weight reduced by 15%
+
+2. CC/MCC Changes:
+- Acute respiratory failure removal impacts multiple Cardiology DRGs
+- Severe malnutrition (E43) downgraded to CC
+
+3. ICD-10 Changes:
+- New ICD-10 code I50.84 added (End-stage heart failure)
+- Code I91.0 removed (No longer valid for billing)
+- Code I33.4 flagged for documentation audit
+
+4. CPT Updates:
+- CPT 33249 RVU increased by 3%
+- CPT 47562 RVU decreased by 2%
+
+5. HCC Model Changes:
+- Diabetes without complications removed from HCC
+- COPD weight reduced by 5%
+
+6. Payment Policy:
+- Readmission penalty threshold tightened
+- Outpatient packaging expanded
